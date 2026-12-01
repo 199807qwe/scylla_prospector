@@ -13,6 +13,6 @@ manifest:
       import: app/west.yml
     - name: prospector-zmk-module                 # <--- Prospector
       remote: carrefinho                          # <--- Prospector
-      revision: main                              # <--- Prospector
+      revision: feat/new-status-screens           # <--- Prospector
   self:
     path: config
